@@ -61,7 +61,7 @@ export function Hero() {
             Descubre el origen emocional de lo que hoy limita tu vida
           </h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-foreground/85">
-            La realidad que vivimos es creada por nuestra mente. En el 95% de los casos, esto se hace en piloto automático, con nuestras  creencias, pensamientos, emociones y hábitos de los que no somos consciente y nos generan resultados que no queremos, afectando nuestra calidad de vida en terminos de salud, dinero y relaciones. Descubrir el origen y transformar nuestra mente, es el único camino para pasar al siguiente nivel en nuestra vida.
+            La realidad que vivimos es creada por nuestra mente. En el 95% de los casos, esto se hace en piloto automático, con nuestras  creencias, pensamientos, emociones y hábitos de los que no somos consciente y nos generan resultados que no queremos, afectando nuestra calidad de vida en terminos de salud, dinero y relaciones. <br /><br />Descubrir el origen y transformar nuestra mente, es el único camino para pasar al siguiente nivel en nuestra vida.
           </p>
         </div>
       </div>
@@ -89,15 +89,15 @@ export function QueEs() {
           </h2>
         <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
           <p className="font-display text-xl text-foreground">
-            Biodescodificación: comprender el conflicto desde una nueva perspectiva
+            Biodescodificación: la herramienta definitiba y práctica para liberarnos del pasado y descubrir nuestro potencial.
           </p>
           <p>
-            La Biodescodificación es un entrenamiento mental que te permite comprender desde un nuevo paradigma la situación que te mantiene en estrés, ya sea una enfermedad, una relación o tu situación económica.
+            La Biodescodificación es un entrenamiento mental que te permite comprender desde un nuevo paradigma cualquier situación que te provoca estrés, ya sea una enfermedad, una relación o tu situación económica.
             <br /><br />
-            Cada síntoma, diagnóstico o experiencia personal la exploramos a profundiad, relacionando tus emociones, tu historia y la manera en que has experimentado determinadas situaciones.
+            Cada síntoma, diagnóstico o experiencia personal la exploramos a profundidad, relacionando tus emociones, tu historia y la manera en que has experimentado determinadas situaciones.
           </p>
           <p>
-            A través de este enfoque, trabajamos directamente con el conflicto que te genera malestar y a partir de ahí, vamos desbloqueando lo que realmente está oculto y limitando tus resultados.
+            A través de este enfoque, trabajamos directamente con el conflicto que te genera malestar. Vamos desbloqueando capa por capa hasta llegar a lo más oculto para que podamos descubrir y comprender que es lo que realmente está limitando tus resultados.
           </p>
           <p>
             Para comprender las enfermedades, el proceso incorpora el estudio del órgano o tejido implicado desde el marco de las 5 Leyes Biológicas. Es requisito contar con diagnóstico médico.
@@ -191,16 +191,14 @@ export function Sobre() {
           </h2>
           <div className="mt-8 space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p>
-              Desde niño tuve una infancía que me dolio mucho. Crecí en un entorno en donde afortunadamente tuve todo lo material, pero emocionalmente fue dura . Vi violencia física y psicológica, alcoholismo,  situaciones de rechazo, de no sentirme suficiente para ser querido, lo que me impactó en todo mi crecimiento hasta casi los 30 años, que fue cuando comprendí que tenía muchos asuntos sin resolver con mi familia y eran para mi los causantes de mis mayores fracazos.
+              Crecí en un entorno el cuál fue emocionalmente duro. Mi vida se desarrolló en medio de situaciones de violencia y problemas relacionados al alcoholismo. Muchas veces sentí el rechazo de mi familia y quienes me rodeaban. Empecé a creer que no era suficiente para ser amado y para desarrollarme profesionalmente, lo que me afectó profundamente en mi autoestima, en mis relaciones de pareja y a nivel profesional. No fue hasta ya entrando a mis 30s cuando tomé consciencia de que debía hacer algo para cambiar mi vida y buscar esas respuestas a lo que me tenía en sufrimiento.
             </p>
             <p>
-              Durante años estuve en distintos tratamientos. Probé nuevas terapias, pagué cursos de coaching y todo lo que encontré, hasta finalmente llegue a la biodescodificación en 2023, que fue lo que realmente me cambio la vida.
+              Durante años estuve en distintos tratamientos. Probé nuevas terapias, pagué cursos de coaching y todo lo que encontré, hasta que finalmente llegue a la biodescodificación en 2023, que fue lo que realmente cambió mi forma de percibir la vida.
             </p>
             <p>
-              Comencé a ver la vida a partir del perdón. A ver la vida con inocencia Fue gracias a esta experiencia que decidí llevar mi vida al siguiente nivel. Cambié mi identidad, me enfoqué en crecer, en expandirme y en tener la valentiía de decidir según mis propias reglas lo que quería en mi vida, y no en las malinterpretaciones que hice de mi pasado, el que sostuve por muchos años sin siquiera darme cuenta, limitando mi potencial. 
-
-
-              <span>{" Fue este gran cambio de consciencia, lo que me llevó a decidir convertirme en biodescodificador y entregarme de lleno a apoyar a los demás en su propio proceso de sanación y crecimiento."}</span>
+              Descubrí lo que era el perdon de verdad. Empecé a ver la vida con inocencia y fue gracias a esta experiencia que decidí llevar mi vida al siguiente nivel. Cambié mi identidad y asumí la responsabilidad de mi vida. Me enfoqué en crecer, en expandirme y en tener la valentiía para comenzar a decidir según mis propias reglas, mis creencias y mis objetivos. Dejé de culpar al pasado y todo aquello que creía en mi papel de "victima" era lo que causaba mis dolores y frustraciones. <br /><br /><br />
+              <span>{"Fue este gran cambio de consciencia, lo que me llevó a decidir convertirme en biodescodificador y entregarme de lleno a apoyar a los demás en su propio proceso de sanación y crecimiento. Todos tenemos un potencial ilimitado y mi misión es ayudar a los demás a descubrirlo y desarrollarlo."}</span>
             </p>
           </div>
         </div>
