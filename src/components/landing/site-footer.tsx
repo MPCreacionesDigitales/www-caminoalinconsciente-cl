@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, MessageCircle, Instagram } from "lucide-react";
 import { WHATSAPP_URL, SITE } from "@/lib/site-config";
-import logoAsset from "@/assets/logo-camino-inconsciente-nuevo.png";
+import logoAsset from "@/assets/logo-mario-paredes.webp";
 
 export function SiteFooter() {
   return (
@@ -11,7 +11,7 @@ export function SiteFooter() {
           <a href="/" aria-label="Inicio">
             <img
               src={logoAsset}
-              alt="Camino al Inconsciente · Biodescodificación"
+              alt="Mario Paredes · Biodescodificación"
               className="h-24 w-auto object-contain"
               loading="lazy"
             />

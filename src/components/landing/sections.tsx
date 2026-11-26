@@ -29,7 +29,7 @@ import { SITE, youtubeId } from "@/lib/site-config";
 import heroImage from "@/assets/hero-mujer.jpg";
 import aboutAsset from "@/assets/mario-chaqueta.webp.asset.json";
 import { Button } from "@/components/ui/button";
-import logoAsset from "@/assets/logo-camino-inconsciente-nuevo.png";
+import logoAsset from "@/assets/logo-mario-paredes.webp";
 
 
 
@@ -53,7 +53,7 @@ export function Hero() {
         <div className="max-w-2xl">
           <img
             src={logoAsset}
-            alt="Camino al Inconsciente · Biodescodificación"
+            alt="Mario Paredes · Biodescodificación"
             className="mb-6 h-40 w-auto object-contain drop-shadow-[0_10px_40px_rgba(209,173,104,0.35)] sm:h-60"
             loading="eager"
           />
