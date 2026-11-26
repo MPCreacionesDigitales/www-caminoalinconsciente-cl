@@ -191,7 +191,7 @@ export function Sobre() {
           </h2>
           <div className="mt-8 space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p>
-              Crecí en un entorno el cuál fue emocionalmente duro. Mi vida se desarrolló en medio de situaciones de violencia y problemas relacionados al alcoholismo. Muchas veces sentí el rechazo de mi familia y quienes me rodeaban. Empecé a creer que no era suficiente para ser amado y para desarrollarme profesionalmente, lo que me afectó profundamente en mi autoestima, en mis relaciones de pareja y a nivel profesional. No fue hasta ya entrando a mis 30s cuando tomé consciencia de que debía hacer algo para cambiar mi vida y buscar esas respuestas a lo que me tenía en sufrimiento.
+              Crecí en un entorno el cuál fue emocionalmente duro. Mi vida se desarrolló en medio de situaciones de violencia y problemas relacionados al alcoholismo. Muchas veces me sentí rechazo por mi familia, abandonado. Empecé a creer que no era suficiente para ser amado y para desarrollarme en las cosas que me gustaban, lo que me afectó profundamente en mi autoestima, en mis relaciones de pareja y a nivel profesional. No fue hasta ya entrando a mis 30s cuando tomé consciencia de que debía hacer algo para cambiar mi vida y buscar respuestas para comprender mi sufrimiento.
             </p>
             <p>
               Durante años estuve en distintos tratamientos. Probé nuevas terapias, pagué cursos de coaching y todo lo que encontré, hasta que finalmente llegue a la biodescodificación en 2023, que fue lo que realmente cambió mi forma de percibir la vida.
