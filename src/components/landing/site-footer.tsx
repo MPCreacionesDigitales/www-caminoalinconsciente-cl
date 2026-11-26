@@ -43,8 +43,8 @@ export function SiteFooter() {
               </a>
             </li>
             <li>
-              <a href="mailto:mparedes@caminoalinconsciente.cl" className="inline-flex items-center gap-2 transition-colors hover:text-foreground">
-                <Mail className="size-4" aria-hidden="true" /> mparedes@caminoalinconsciente.cl
+              <a href="mailto:mario.paredesc1989@gmail.com" className="inline-flex items-center gap-2 transition-colors hover:text-foreground">
+                <Mail className="size-4" aria-hidden="true" /> mario.paredesc1989@gmail.com
               </a>
             </li>
           </ul>
