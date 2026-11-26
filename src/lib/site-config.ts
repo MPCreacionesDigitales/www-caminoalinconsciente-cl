@@ -3,7 +3,7 @@
  */
 export const CHECKOUT_URL = "https://pay.hotmart.com/E107122530K?off=bn5bjjlg";
 
-export const SITE_URL = "https://caminoalinconsciente.cl";
+export const SITE_URL = "https://marioparedesoficial.vercel.app";
 
 export const WHATSAPP_NUMBER = "56990229732";
 

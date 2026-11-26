@@ -18,5 +18,5 @@ Disallow: /.mcp/
 Disallow: /.lovable/
 Disallow: /.well-known/
 
-Sitemap: https://caminoalinconsciente.cl/sitemap.xml
+Sitemap: https://marioparedesoficial.vercel.app/sitemap.xml
 

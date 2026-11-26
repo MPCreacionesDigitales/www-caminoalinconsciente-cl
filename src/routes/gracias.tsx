@@ -17,11 +17,11 @@ export const Route = createFileRoute("/gracias")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://caminoalinconsciente.cl/gracias" },
+      { property: "og:url", content: "https://marioparedesoficial.vercel.app/gracias" },
       { name: "twitter:card", content: "summary" },
     ],
     links: [
-      { rel: "canonical", href: "https://caminoalinconsciente.cl/gracias" },
+      { rel: "canonical", href: "https://marioparedesoficial.vercel.app/gracias" },
     ],
   }),
   component: Gracias,

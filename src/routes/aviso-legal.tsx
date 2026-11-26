@@ -13,10 +13,10 @@ export const Route = createFileRoute("/aviso-legal")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "article" },
-      { property: "og:url", content: "https://caminoalinconsciente.cl/aviso-legal" },
+      { property: "og:url", content: "https://marioparedesoficial.vercel.app/aviso-legal" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://caminoalinconsciente.cl/aviso-legal" }],
+    links: [{ rel: "canonical", href: "https://marioparedesoficial.vercel.app/aviso-legal" }],
   }),
   component: () => (
     <LegalPage
