@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as GraciasRouteImport } from './routes/gracias'
 import { Route as McpRouteImport } from './routes/mcp'
+import { Route as PlanesRouteImport } from './routes/planes'
 import { Route as PoliticaDePrivacidadRouteImport } from './routes/politica-de-privacidad'
 import { Route as TerminosYCondicionesRouteImport } from './routes/terminos-y-condiciones'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
@@ -39,6 +40,11 @@ const GraciasRoute = GraciasRouteImport.update({
 const McpRoute = McpRouteImport.update({
   id: '/mcp',
   path: '/mcp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanesRoute = PlanesRouteImport.update({
+  id: '/planes',
+  path: '/planes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PoliticaDePrivacidadRoute = PoliticaDePrivacidadRouteImport.update({
@@ -86,6 +92,7 @@ export interface FileRoutesByFullPath {
   '/aviso-legal': typeof AvisoLegalRoute
   '/gracias': typeof GraciasRoute
   '/mcp': typeof McpRoute
+  '/planes': typeof PlanesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
   '/terminos-y-condiciones': typeof TerminosYCondicionesRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
@@ -99,6 +106,7 @@ export interface FileRoutesByTo {
   '/aviso-legal': typeof AvisoLegalRoute
   '/gracias': typeof GraciasRoute
   '/mcp': typeof McpRoute
+  '/planes': typeof PlanesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
   '/terminos-y-condiciones': typeof TerminosYCondicionesRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
@@ -113,6 +121,7 @@ export interface FileRoutesById {
   '/aviso-legal': typeof AvisoLegalRoute
   '/gracias': typeof GraciasRoute
   '/mcp': typeof McpRoute
+  '/planes': typeof PlanesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
   '/terminos-y-condiciones': typeof TerminosYCondicionesRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
@@ -128,6 +137,7 @@ export interface FileRouteTypes {
     | '/aviso-legal'
     | '/gracias'
     | '/mcp'
+    | '/planes'
     | '/politica-de-privacidad'
     | '/terminos-y-condiciones'
     | '/.mcp/list-tools'
@@ -141,6 +151,7 @@ export interface FileRouteTypes {
     | '/aviso-legal'
     | '/gracias'
     | '/mcp'
+    | '/planes'
     | '/politica-de-privacidad'
     | '/terminos-y-condiciones'
     | '/.mcp/list-tools'
@@ -154,6 +165,7 @@ export interface FileRouteTypes {
     | '/aviso-legal'
     | '/gracias'
     | '/mcp'
+    | '/planes'
     | '/politica-de-privacidad'
     | '/terminos-y-condiciones'
     | '/.mcp/list-tools'
@@ -168,6 +180,7 @@ export interface RootRouteChildren {
   AvisoLegalRoute: typeof AvisoLegalRoute
   GraciasRoute: typeof GraciasRoute
   McpRoute: typeof McpRoute
+  PlanesRoute: typeof PlanesRoute
   PoliticaDePrivacidadRoute: typeof PoliticaDePrivacidadRoute
   TerminosYCondicionesRoute: typeof TerminosYCondicionesRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
@@ -205,6 +218,13 @@ declare module '@tanstack/react-router' {
       path: '/mcp'
       fullPath: '/mcp'
       preLoaderRoute: typeof McpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planes': {
+      id: '/planes'
+      path: '/planes'
+      fullPath: '/planes'
+      preLoaderRoute: typeof PlanesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/politica-de-privacidad': {
@@ -264,6 +284,7 @@ const rootRouteChildren: RootRouteChildren = {
   AvisoLegalRoute: AvisoLegalRoute,
   GraciasRoute: GraciasRoute,
   McpRoute: McpRoute,
+  PlanesRoute: PlanesRoute,
   PoliticaDePrivacidadRoute: PoliticaDePrivacidadRoute,
   TerminosYCondicionesRoute: TerminosYCondicionesRoute,
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
