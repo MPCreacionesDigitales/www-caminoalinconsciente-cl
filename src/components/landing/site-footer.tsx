@@ -52,7 +52,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="section-shell mt-10 border-t border-border pt-6 text-xs text-muted-foreground">
-        © {new Date().getFullYear()} {SITE.name}. Todos los derechos reservados.
+        © {new Date().getFullYear()} Biodescodificación. Todos los derechos reservados.
       </div>
     </footer>
   );

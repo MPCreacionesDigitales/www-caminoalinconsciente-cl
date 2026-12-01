@@ -133,7 +133,7 @@ export function QueEs() {
 /* ------------------------------ Cómo funciona ----------------------------- */
 
 const pasos = [
-  { n: "01", title: "Compra tu sesión", text: "Reserva de forma segura a través de Hotmart." },
+  { n: "01", title: "Elige tu plan", text: "Hazlo a través de Hotmart. Tienes garantía de 15 días" },
   { n: "02", title: "Agenda el día", text: "Elige el horario que mejor se acomode a ti." },
   { n: "03", title: "Conéctate por videollamada", text: "Un espacio privado, tranquilo y confidencial." },
   { n: "04", title: "Comienza tu transformación", text: "Te llevas un protocolo práctico para aplicar." },
@@ -214,7 +214,7 @@ export function Precio() {
           </p>
           <div className="mt-9">
             <CtaButton size="xl" className="w-full sm:w-auto">
-              Reservar Mi Sesión
+              VER PLANES
             </CtaButton>
           </div>
           <ul className="mt-5 inline-flex flex-col items-start gap-2 text-sm text-muted-foreground">
@@ -309,14 +309,11 @@ export function VideoSection() {
     <section id="video" className="border-y border-border bg-card py-20 sm:py-28">
       <div className="section-shell max-w-4xl">
         <div className="max-w-2xl">
-          <p className="eyebrow">¿Cómo es una sesión?</p>
+          <p className="eyebrow">¿CÓMO TRABAJAMOS EN UNA SESIÓN?</p>
           <h2 className="rule-gold mt-5 text-3xl leading-tight font-semibold sm:text-4xl">
             Míralo antes de reservar
           </h2>
-          <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-            Antes de reservar, mira cómo es el encuentro: un espacio privado por videollamada
-            donde revisamos tu historia para encontrar el origen de lo que hoy te limita.
-          </p>
+          <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{"\n"}</p>
         </div>
 
         <div className="relative mt-10 aspect-video overflow-hidden rounded-lg border border-gold/30 shadow-elevated">
