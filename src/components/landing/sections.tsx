@@ -208,9 +208,9 @@ export function Precio() {
     <section id="precio" className="py-20 sm:py-28">
       <div className="section-shell max-w-2xl">
         <div className="border-y border-gold/40 py-10 text-center sm:py-14">
-          <h2 className="text-2xl font-medium sm:text-3xl">Sesión Online</h2>
+          <h2 className="text-2xl font-medium sm:text-3xl">Primera Sesión</h2>
           <p className="mt-4 text-base text-muted-foreground">
-            Sesión privada 1 a 1 por videollamada, con protocolo práctico incluido.
+            Descubramos lo que está limitando tu vida
           </p>
           <div className="mt-9">
             <CtaButton size="xl" className="w-full sm:w-auto">
