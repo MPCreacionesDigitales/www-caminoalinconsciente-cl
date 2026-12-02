@@ -17,7 +17,7 @@ Los botones mantienen los mismos tres enlaces de Hotmart y abren en pestaña nue
 Al final de la página, antes del pie, el aviso: la biodescodificación es una herramienta de acompañamiento y autoconocimiento, no un método validado para diagnosticar o tratar enfermedades, no sustituye la atención médica o psicológica, y no se prometen resultados económicos.
 
 ## Fotos
-Usaré las 3 fotos que me envíes (una por plan: Salud, Abundancia, Descubre). Hasta recibirlas no pongo ninguna imagen de reemplazo ni imágenes IA.
+Tus 3 fotos, una por plan: la de la persona descubriendo para «Descubre lo que te está Deteniendo», la de salud para «Transforma tu Salud» y la de abundancia para «Desbloquea tu Abundancia». Optimizadas para que carguen rápido sin perder calidad. Sin imágenes IA.
 
 ## Lo que no cambia
 El resto del sitio, el botón PLANES y las demás funciones quedan igual.
@@ -31,4 +31,4 @@ Revisar en computador y celular: textos completos, fotos visibles, cada botón c
 ## Detalles técnicos
 - `src/lib/site-config.ts`: ampliar `PLANES` con subtitulo, descripcion (párrafos), trabajar[], incluye[], frase, boton e imagen; URLs sin cambios.
 - `src/routes/planes.tsx`: secciones apiladas `grid md:grid-cols-2` alternadas; `CtaButton` variante gold; bloque de aviso legal.
-- Fotos subidas con lovable-assets a `src/assets/plan-salud|abundancia|descubre.*.asset.json`, resueltas con el host público como la foto de Mario (Vercel).
+- Fotos (descubrir.jpg, salud.jpg, abundancia.jpg) subidas con lovable-assets a `src/assets/plan-salud|abundancia|descubre.*.asset.json`, resueltas con el host público como la foto de Mario (Vercel).
