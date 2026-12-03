@@ -3,13 +3,13 @@ import { PLANES, SITE_URL } from "@/lib/site-config";
 import { CtaButton } from "@/components/landing/cta-button";
 import { SiteFooter } from "@/components/landing/site-footer";
 import logoAsset from "@/assets/logo-mario-paredes.webp";
-import saludAsset from "@/assets/plan-salud.webp.asset.json";
+import saludAsset from "@/assets/plan-salud-radiografia.webp.asset.json";
 import abundanciaAsset from "@/assets/plan-abundancia.webp.asset.json";
 import descubrirAsset from "@/assets/plan-descubrir.webp.asset.json";
 
 const ASSET_HOST = "https://www-caminoalinconsciente-cl.lovable.app";
 const imagenes: Record<string, { src: string; w: number; h: number }> = {
-  salud: { src: new URL(saludAsset.url, ASSET_HOST).href, w: 1400, h: 933 },
+  salud: { src: new URL(saludAsset.url, ASSET_HOST).href, w: 1200, h: 800 },
   abundancia: { src: new URL(abundanciaAsset.url, ASSET_HOST).href, w: 1400, h: 933 },
   descubrir: { src: new URL(descubrirAsset.url, ASSET_HOST).href, w: 927, h: 1400 },
 };
