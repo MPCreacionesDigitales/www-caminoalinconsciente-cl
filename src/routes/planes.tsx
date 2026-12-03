@@ -88,7 +88,7 @@ function Planes() {
           })}
         </div>
         <p className="mx-auto mt-20 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
-          La biodescodificación es una herramienta de acompañamiento y autoconocimiento. No es un método validado para diagnosticar ni tratar enfermedades y no sustituye la atención médica o psicológica profesional. No se prometen resultados económicos.
+          La biodescodificación es una herramienta de acompañamiento y autoconocimiento. Es un método que complementa el tratamiento médico y no reemplaza atención psicológica..
         </p>
         <p className="mt-12 text-center">
           <Link to="/" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
