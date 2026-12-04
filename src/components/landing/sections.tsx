@@ -214,7 +214,7 @@ export function Precio() {
           </p>
           <div className="mt-9">
             <CtaButton size="xl" className="w-full sm:w-auto" href="/planes">
-              VER PLANES
+              QUIERO AVANZAR
             </CtaButton>
           </div>
           <ul className="mt-5 inline-flex flex-col items-start gap-2 text-sm text-muted-foreground">
@@ -286,7 +286,7 @@ export function CtaFinal() {
         </p>
         <div className="mt-10">
           <CtaButton variant="gold" size="xl" href="/planes">
-            Agendar Mi Sesión Ahora
+            COMENZAR MI TRANSFORMACIÓN
           </CtaButton>
         </div>
       </div>

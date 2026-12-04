@@ -6,7 +6,8 @@ export function SiteHeader() {
       <div className="section-shell flex flex-wrap items-center justify-end gap-x-4 gap-y-2 py-3 sm:py-4">
         <div className="flex flex-wrap items-center justify-end gap-2">
           <CtaButton size="md" className="shrink-0" href="/planes">
-            PLANES
+            PRÓXIMO
+            PASO
           </CtaButton>
         </div>
       </div>
