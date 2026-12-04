@@ -213,7 +213,7 @@ export function Precio() {
             Descubramos lo que está limitando tu vida
           </p>
           <div className="mt-9">
-            <CtaButton size="xl" className="w-full sm:w-auto">
+            <CtaButton size="xl" className="w-full sm:w-auto" href="/planes">
               VER PLANES
             </CtaButton>
           </div>
@@ -285,7 +285,7 @@ export function CtaFinal() {
           verdadero origen.
         </p>
         <div className="mt-10">
-          <CtaButton variant="gold" size="xl">
+          <CtaButton variant="gold" size="xl" href="/planes">
             Agendar Mi Sesión Ahora
           </CtaButton>
         </div>
