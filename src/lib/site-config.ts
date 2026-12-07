@@ -34,7 +34,7 @@ export const PLANES = [
   {
     clave: "salud",
     nombre: "Transforma tu Salud",
-    url: "https://pay.hotmart.com/R108748563O?bid=1796140169811",
+    url: "https://pay.hotmart.com/R108748563O?off=5isy0i16",
     subtitulo: "Un proceso personalizado de autoconocimiento en 3 sesiones.",
     descripcion: [
       "Recibir un diagnóstico médico a menudo genera mucho estrés, un montón de preguntas, despierta distintas emociones y preocupaciones. Pero ¿alguna vez te has detenido a explorar cómo has vivido emocionalmente tu historia y qué experiencias pueden estar influyendo en tu bienestar?",
@@ -60,7 +60,7 @@ export const PLANES = [
   {
     clave: "abundancia",
     nombre: "Desbloquea tu Abundancia",
-    url: "https://pay.hotmart.com/A108748931C",
+    url: "https://pay.hotmart.com/A108748931C?off=hwozpepj",
     subtitulo: "3 Sesiones para transformar tu relación con el dinero y desarrollar tu potencial.",
     descripcion: [
       "¿Trabajas, te esfuerzas y haces todo lo posible por progresar, pero sientes que económicamente no avanzas como quisieras?",
